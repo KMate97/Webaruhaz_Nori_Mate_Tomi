@@ -72,6 +72,14 @@ header img {
     border-radius: 30px;
 }
 
+header a {
+    text-decoration: none;
+    display: grid;
+    list-style:none;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: auto;
+    width: 30px;
+}
 main > hr {
 display: none;
 }
