@@ -150,6 +150,15 @@ margin: 0 10px 12px;
 align-items: stretch;
 }
 
+article {
+    text-align: center;
+}
+
+.termekek {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
 article,
 aside {
 min-width: 0;
@@ -169,6 +178,10 @@ article p {
 margin: 0 0 22px;
 color: #64748b;
 font-size: 14px;
+}
+
+article img {
+    width: 100px;
 }
 
 aside {
