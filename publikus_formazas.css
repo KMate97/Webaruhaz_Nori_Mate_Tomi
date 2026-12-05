@@ -68,6 +68,10 @@ font-size: 27px;
 cursor: pointer;
 }
 
+header img {
+    border-radius: 30px;
+}
+
 main > hr {
 display: none;
 }
