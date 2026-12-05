@@ -74,8 +74,8 @@ header img {
 
 header a {
     text-decoration: none;
-    display: grid;
     list-style:none;
+    display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     padding: auto;
     width: 30px;
